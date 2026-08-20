@@ -1,1 +1,20 @@
-<div id="root"></div><script type="module" src="/src/main.jsx"></script>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SymDiaThe | Cardiovascular Health Awareness & Education</title>
+    <meta name="description" content="SymDiaThe is an interactive cardiovascular health awareness platform offering disease education, interactive symptom exploration, AI assistance, and health quizzes." />
+    <script>
+      (function() {
+        const savedTheme = localStorage.getItem('theme');
+        const theme = savedTheme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
